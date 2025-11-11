@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "declaration": true,
+    "declarationMap": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "isolatedModules": true,
+    "lib": ["es2022"],
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "noEmitOnError": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "es2022",
+    "esModuleInterop": true,
+    "baseUrl": ".",
+    "paths": {
+      "@e-bank/tarjeta_debito": ["libs/tarjeta_debito/src/index.ts"],
+      "@e-bank/tarjeta_debito/*": ["libs/tarjeta_debito/src/*"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}

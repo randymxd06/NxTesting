@@ -1,0 +1,22 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/web/eBankWeb-e2e"
+    },
+    {
+      "path": "./apps/web/eBankWeb"
+    },
+    {
+      "path": "./apps/api/eBankServices-e2e"
+    },
+    {
+      "path": "./apps/api/eBankServices"
+    },
+    {
+      "path": "./libs/tarjeta_debito"
+    }
+  ]
+}

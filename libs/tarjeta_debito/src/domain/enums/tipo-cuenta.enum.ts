@@ -1,0 +1,7 @@
+export enum TipoCuenta {
+  AHORROS = 'AHORROS',
+  CORRIENTE = 'CORRIENTE',
+  NOMINA = 'NOMINA',
+  PLAZO_FIJO = 'PLAZO_FIJO',
+  JUVENIL = 'JUVENIL',
+}
